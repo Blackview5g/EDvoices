@@ -5,13 +5,12 @@
 ![Главное окно EDVoice](ССЫЛКА_НА_СКРИН_ГЛАВНОГО_ОКНА)
 <img width="1262" height="606" alt="Screenshot_75" src="https://github.com/user-attachments/assets/7c173dea-39c6-4eaf-b87b-b018980d2109" />
 
-
-
 <details>
 <summary><b>Посмотреть скриншоты настроек и выбора голосов</b></summary>
 
-![Настройки программы](ССЫЛКА_НА_СКРИН_НАСТРОЕК)
-![Настройки голоса](ССЫЛКА_НА_СКРИН_ГОЛОСОВ)
+<img width="713" height="574" alt="Screenshot_72" src="https://github.com/user-attachments/assets/7d7d6c7d-3945-48cb-8da7-247771c60a51" />
+<img width="715" height="580" alt="Screenshot_73" src="https://github.com/user-attachments/assets/56c1c745-582f-47c1-81d0-37b23e426a93" />
+<img width="716" height="579" alt="Screenshot_74" src="https://github.com/user-attachments/assets/eb5d8f35-4084-4d09-a51a-62cbebb83d61" />
 
 </details>
 ![Uploading Screenshot_75.jpg…]()
