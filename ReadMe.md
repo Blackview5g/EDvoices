@@ -13,8 +13,6 @@
 <img width="716" height="579" alt="Screenshot_74" src="https://github.com/user-attachments/assets/eb5d8f35-4084-4d09-a51a-62cbebb83d61" />
 
 </details>
-![Uploading Screenshot_75.jpg…]()
-
 
 **EDVoice** — программа для озвучивания игровых событий и сообщений в **Elite Dangerous**. 
 
