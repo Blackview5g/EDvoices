@@ -2,7 +2,7 @@
 
 ## 🖼️ Интерфейс программы
 
-![Главное окно EDVoice] <img width="1262" height="606" alt="Screenshot_75" src="https://github.com/user-attachments/assets/7c173dea-39c6-4eaf-b87b-b018980d2109" />
+![Главное окно EDVoice](ССЫЛКА_НА_СКРИН_ГЛАВНОГО_ОКНА) <img width="1262" height="606" alt="Screenshot_75" src="https://github.com/user-attachments/assets/7c173dea-39c6-4eaf-b87b-b018980d2109" />
 
 
 
