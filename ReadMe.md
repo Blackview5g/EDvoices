@@ -136,4 +136,5 @@ Theocracy=\StationMusic\Gregorian - Moments Of Peace.Mp3
 ---
 
 > *Отказ от ответственности (Disclaimer): EDVoice является неофициальным фанатским проектом, не связанным с Frontier Developments plc. Все права на Elite Dangerous и связанные с ней торговые марки принадлежат Frontier Developments plc. Программа работает исключительно с открытыми файлами пилотского журнала и не модифицирует файлы игры.*
+> 
 > *EDVoice is an unofficial fan-made utility and is not affiliated with, endorsed, or sponsored by Frontier Developments plc.*
