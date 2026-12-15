@@ -1,8 +1,8 @@
 # EDVoice — Борт-ассистент для Elite Dangerous
 
 ## 🖼️ Интерфейс программы
-<details>
-<summary><b>🖼️ Показать скриншот главного окна программы</b></summary>
+
+![Главное окно EDVoice](ССЫЛКА_НА_СКРИН_ГЛАВНОГО_ОКНА)
 <img width="1262" height="606" alt="Screenshot_75" src="https://github.com/user-attachments/assets/7c173dea-39c6-4eaf-b87b-b018980d2109" />
 
 
