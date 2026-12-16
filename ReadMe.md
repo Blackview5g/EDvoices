@@ -127,7 +127,7 @@ Theocracy=\StationMusic\Gregorian - Moments Of Peace.Mp3
 
 ## 👨‍💻 Авторы и благодарности
 
-* **Автор программы и оригинальной концепции:** **Sardak** форум [ELITE GAMES]([https://elite-games.ru](https://www.elite-games.ru/conference/viewtopic.php?t=65318&postdays=0&postorder=asc&start=0)
+* **Автор программы и оригинальной концепции:** **Sardak** (форум [ELITE GAMES](https://www.elite-games.ru/conference/viewtopic.php?t=65318&postdays=0&postorder=asc&start=0))
 * **Поддержка, адаптация под актуальные патчи и новые модули (с 2026 г.):** **blacview**
 * **Озвучка:** энтузиасты сообщества [ELITE GAMES](https://www.elite-games.ru/conference/viewtopic.php?t=65318&postdays=0&postorder=asc&start=0) (включая живые голоса борт-компьютера — Светлану и Артура).
 
