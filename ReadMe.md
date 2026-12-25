@@ -8,11 +8,10 @@
 <details>
 <summary><b>Посмотреть скриншоты настроек и выбора голосов</b></summary>
 
-<img width="713" height="574" alt="Screenshot_72" src="https://github.com/user-attachments/assets/7d7d6c7d-3945-48cb-8da7-247771c60a51" />
-<img width="715" height="580" alt="Screenshot_73" src="https://github.com/user-attachments/assets/56c1c745-582f-47c1-81d0-37b23e426a93" />
-<img width="710" height="570" alt="Screenshot_9" src="https://github.com/user-attachments/assets/59367b99-fe9f-4196-bebf-cc110a5fa05e" />
-<img width="716" height="574" alt="Screenshot_8" src="https://github.com/user-attachments/assets/18e64509-b24a-4561-b5fa-773223e86904" />
-
+<img width="721" height="579" alt="Screenshot_21" src="https://github.com/user-attachments/assets/24883063-254c-43da-ad45-2a7032bd4428" />
+<img width="720" height="581" alt="Screenshot_22" src="https://github.com/user-attachments/assets/053e4366-da3a-4b2b-8f4f-8e2bb8b773ad" />
+<img width="719" height="581" alt="Screenshot_23" src="https://github.com/user-attachments/assets/fe6c699d-1639-4211-8403-eb390bd2ef38" />
+<img width="720" height="580" alt="Screenshot_24" src="https://github.com/user-attachments/assets/56bb9a14-b6f9-4512-af98-5a954521c627" />
 
 </details>
 
