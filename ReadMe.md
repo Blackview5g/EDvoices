@@ -8,7 +8,7 @@
 <details>
 <summary><b>Посмотреть скриншоты настроек и выбора голосов</b></summary>
 
-<img width="721" height="579" alt="Screenshot_21" src="https://github.com/user-attachments/assets/24883063-254c-43da-ad45-2a7032bd4428" />
+<img width="717" height="580" alt="Screenshot_59" src="https://github.com/user-attachments/assets/9ed68555-2607-44e1-9b28-775e56c5d219" />
 <img width="720" height="581" alt="Screenshot_22" src="https://github.com/user-attachments/assets/053e4366-da3a-4b2b-8f4f-8e2bb8b773ad" />
 <img width="719" height="581" alt="Screenshot_23" src="https://github.com/user-attachments/assets/fe6c699d-1639-4211-8403-eb390bd2ef38" />
 <img width="720" height="580" alt="Screenshot_24" src="https://github.com/user-attachments/assets/56bb9a14-b6f9-4512-af98-5a954521c627" />
